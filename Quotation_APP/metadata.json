@@ -1,0 +1,8 @@
+{
+  "name": "Remix: QuotationHub Dashboard",
+  "description": "Supplier quotation management system with golden hour aesthetic and visual analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

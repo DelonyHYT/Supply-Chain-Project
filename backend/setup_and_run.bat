@@ -1,0 +1,13 @@
+@echo off
+echo [1/4] Creating Python Virtual Environment...
+python -m venv venv
+
+echo [2/4] Activating Virtual Environment...
+call venv\Scripts\activate
+
+echo [3/4] Installing Backend Dependencies...
+pip install -r requirements.txt
+
+echo [4/4] Starting FastAPI Server on http://localhost:8000 ...
+echo Press Ctrl+C to stop the server.
+uvicorn app.main:app --reload --port 8000
